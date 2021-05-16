@@ -1,5 +1,5 @@
 # Description
-The Games Api or "api-games" is used to gain information on games
+The Games Api or "api-games" is used to gain information on games.
 There are public endpoints using normal authentication and admin endpoints with require a special authentication
 
 # URL
