@@ -36,4 +36,4 @@ socket.emit('game:chat-public:msg', JSON.stringify({msg:'some text'})) // sample
 - https://datatracker.ietf.org/doc/html/rfc6455
 
 # List Of Events
----Coming soon---
+[Table](https://bit.ly/3yLFEAb)
