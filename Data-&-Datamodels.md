@@ -1,1 +1,11 @@
 WIP
+
+### Random Data
+- Game Languages: ``en, de, fr, tr, pt, th, nl, es, ru, vi, it, ms, ro, cs``
+- Ranked Languages: ``en, th, vi, fr``
+- Minutes to pass to show a player as offline after last ping: ``10``
+- Game Chat Max Message Length: ``140 Characters``
+- Private Chat Max Message Length: ``512 Characters``
+- Lootbox Loot: Epic Item Odds = ``18%``, Legendary Item Odds = ``8%``
+- Ads per day limit: ``100 to 300`` depending on you account level
+- Event times: Halloween 
