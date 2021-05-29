@@ -9,7 +9,7 @@ It seems that none of the endpoints requires authentication.
 - "/avatarItems/{file} - Return the image corresponding to the given file
 - "/promotions/{file}" - Return the image corresponding to the given file
 - "/promos/{file}" - Return the image corresponding to the given file
-- "/emojis/{file}" - Returns json file corresponding to the given emoji
+- "/animations/emojis/{file}" - Returns json file corresponding to the given emoji
 
 ### Examples:
 - https://cdn.werewolf-apps.com/promos/zodiac_promotion@3x.jpg
