@@ -1,6 +1,19 @@
 WIP
 
-### Random Data
+
+### Common Objects
+- [Player](https://github.com/Nul-led/wwo/blob/master/data/player.json)
+- [Inventory](https://github.com/Nul-led/wwo/blob/master/data/inventory.json)
+- Clan
+- Item
+- Role
+- Chat Message
+- Battlepass
+- RankedSeason
+- AvatarItemSet
+- GameSettings
+
+### Additional Information
 - Game Languages: ``en, de, fr, tr, pt, th, nl, es, ru, vi, it, ms, ro, cs``
 - Ranked Languages: ``en, th, vi, fr``
 - Minutes to pass to show a player as offline after last ping: ``10``
