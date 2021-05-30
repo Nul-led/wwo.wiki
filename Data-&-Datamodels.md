@@ -7,4 +7,4 @@ WIP
 - Game Chat Max Message Length: ``140 Characters``
 - Private Chat Max Message Length: ``512 Characters``
 - Lootbox Loot: Epic Item Odds = ``18%``, Legendary Item Odds = ``8%``
-- Ads per day limit: ``100 to 300`` depending on you account level
+- Ads per day limit: ``100 to 300``
