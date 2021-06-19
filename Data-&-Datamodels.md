@@ -4,7 +4,7 @@ WIP
 ### Common Objects
 - [Player](https://github.com/Nul-led/wwo/blob/master/data/player.json)
 - [Inventory](https://github.com/Nul-led/wwo/blob/master/data/inventory.json)
-- Clan
+- [Clan](https://github.com/Nul-led/wwo/blob/master/data/clan.json)
 - Item
 - Role
 - Chat Message
