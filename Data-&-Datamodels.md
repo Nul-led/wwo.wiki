@@ -8,7 +8,7 @@ WIP
 - Item
 - Role
 - Chat Message
-- Battlepass
+- [Battlepass](https://github.com/Nul-led/wwo/blob/master/data/battlepass.json)
 - RankedSeason
 - AvatarItemSet
 - GameSettings
