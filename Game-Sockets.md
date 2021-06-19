@@ -27,7 +27,7 @@ const socket = io.connect('https://api-games.werewolf-apps.com', params) // Open
 
 socket.on('game-joined', data => console.log(JSON.parse(data))) // example listener
 
-socket.emit('game:chat-public:msg', JSON.stringify({ msg:'some text' })) // sample event
+socket.emit('game:chat-public:msg', JSON.stringify({ msg: 'some text' })) // sample event
 ```
 
 # References
