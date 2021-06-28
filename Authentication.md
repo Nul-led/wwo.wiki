@@ -1,5 +1,5 @@
 # Description
-Since WWO uses many features of Firebase, authentication is also a part of it. Firebase uses various providers to authenticate you, such as oauth and email/password authentication. Then you get a signed authentication token (or accesstoken), a json web token that is used to communicate with the various backend api's.
+Since WWO uses many features of Firebase, authentication is also a part of it. Firebase uses various providers to authenticate you, such as oauth and email/password authentication. You will need to get a signed authentication token (or accesstoken), a json web token that is used to communicate with the various backend api's.
 There are several methods to obtain a token. These are listed [here](https://firebase.google.com/docs/reference/rest/auth).
 
 # Information
